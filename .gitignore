@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Logs
+lenticular.log
+
+# Uploads and Data
+data/inputs/*.pdf
+data/inputs/*.tmp
+!data/inputs/.gitkeep
